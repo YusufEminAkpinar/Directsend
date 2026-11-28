@@ -1,0 +1,11 @@
+# Copy these optional properties into your local.properties (which is gitignored)
+# to override the default test AdMob IDs and local relay endpoint.
+
+# AdMob (defaults to Google's official test IDs if omitted)
+ADMOB_APP_ID=ca-app-pub-3940256099942544~3347511713
+ADMOB_BANNER_AD_UNIT_ID=ca-app-pub-3940256099942544/6300978111
+ADMOB_INTERSTITIAL_AD_UNIT_ID=ca-app-pub-3940256099942544/1033173712
+
+# VPS Relay server (defaults to 127.0.0.1:47294 if omitted)
+VPS_RELAY_IP=127.0.0.1
+VPS_RELAY_PORT=47294
